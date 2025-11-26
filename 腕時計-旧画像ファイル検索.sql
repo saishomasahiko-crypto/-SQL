@@ -1,0 +1,1 @@
+select * from all_shouhin_t where sh_gazou_pc_1 != '1_pc.jpg' and sh_zaiko_f = '0'
